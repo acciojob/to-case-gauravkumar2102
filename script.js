@@ -1,7 +1,7 @@
 function toCase(text) {
   // write your code here
-	let lower=text.tolowercase();
-	let upper=text.touppercase();
+	let lower=text.toLowerCase();
+	let upper=text.toUpperCase();
 
 	return lower+"-"+upper;
 }
